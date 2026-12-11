@@ -1,4 +1,9 @@
-# Brechas de Salud Mental y Factores Estructurales Urbanos en Bogotá
+<h1 align="center">Brechas de Salud Mental y Factores Estructurales Urbanos en Bogotá</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Lenguaje-Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Lenguaje: Python">
+  <img src="https://img.shields.io/badge/Visualizaci%C3%B3n-Streamlit-AC2531?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Visualización: Streamlit">
+</p>
 ### Caso del suicidio y la salud autopercibida — DataJam Edición 3, 2026
 
 **Equipo:** GEMMA 2.0
